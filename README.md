@@ -37,4 +37,3 @@
 
 本项目使用 ChatGPT 辅助编写代码。
 
-Co-authored-by: Codex <codex@openai.com>
