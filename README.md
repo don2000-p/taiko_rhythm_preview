@@ -36,3 +36,5 @@
 制作者更新频率很慢，修复和新功能没有固定时间表，感谢理解。
 
 本项目使用 ChatGPT 辅助编写代码。
+
+Co-authored-by: Codex <codex@openai.com>
